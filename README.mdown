@@ -46,11 +46,11 @@ re-configuring the binary path again in their initializer files.
 ### When using with other gems
 
 You will need to configure the path manually. You can get the path to
-the executable by using this: `Gem.bin_path('wkhtmltopdf-heroku', 'wkhtmltopdf-linux-amd64')`
+the executable by using this: `Gem.bin_path('wkhtmltopdf-heroku', 'wkhtmltopdf-linux-arm64')`
 
 ## Current wkhtmltopdf version
 
-[0.12.6.1 r2 Ubuntu Jammy AMD64](https://github.com/wkhtmltopdf/packaging/releases/tag/0.12.6.1-2)
+[0.12.6.1 r2 Debian Bullseye ARM64](https://github.com/wkhtmltopdf/packaging/releases/tag/0.12.6.1-2)
 
 For more details see [CHANGELOG](https://github.com/wkhtmltopdf/wkhtmltopdf/releases/0.12.6/)
 
